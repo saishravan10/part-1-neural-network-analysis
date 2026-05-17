@@ -1,0 +1,4 @@
+Model,Layers,LR,Accuracy
+Model_A,"(32,)",0.001,0.9825
+Model_B,"(64, 32)",0.001,0.98
+Model_C,"(128, 64)",0.0005,0.9825
